@@ -16,4 +16,9 @@ R30x pin diagram:
 ![https://drive.google.com/open?id=18H4IMCvlUpzvzFFYwWcWVzCEbnvOIIu3](https://drive.google.com/open?id=18H4IMCvlUpzvzFFYwWcWVzCEbnvOIIu3)
 
 ## Adafruit Fingerprint library:
+https://github.com/adafruit/Adafruit-Fingerprint-Sensor-Library
+
+
+Next copy the code in the code section to the arduino software and dump it into the arduino board and do execute it.
+
 
